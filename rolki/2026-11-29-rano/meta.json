@@ -1,0 +1,32 @@
+{
+  "data": "2026-11-29",
+  "slot": "rano",
+  "publikacja": "08:00",
+  "scena": "jesien-latarnie",
+  "typ_okazji": "sezon",
+  "id_pytania": 2085,
+  "link": "https://jazda.io/testy/wszystkie-pytania/2085",
+  "blog": "https://jazda.io/blog/zaparkowany-pojazd-wlaczony-silnik-zakaz-oddalania",
+  "pytanie": "Czy po zaparkowaniu pojazdu wolno Ci oddalić się od niego, gdy ma włączony silnik?",
+  "poprawna_odpowiedz": "Nie",
+  "uzasadnienie": "Kierowcy nie wolno oddalić się od auta, gdy silnik pracuje. Przepis nie robi wyjątku nawet na chwilę.",
+  "podstawa": "art. 60 ust. 2 pkt 1 PoRD",
+  "numer_katalogu": 7462,
+  "punkty": 2,
+  "utwor": {
+    "plik": "perfect-instrumental.mp3",
+    "tytul": "Perfect (Instrumental)",
+    "autor": null,
+    "zrodlo": "Meta Sound Collection",
+    "licencja": "Meta Sound Collection - do uzytku na Facebooku i Instagramie, bez atrybucji",
+    "platformy": [
+      "facebook",
+      "instagram"
+    ]
+  },
+  "lektor": "ElevenLabs eleven_v3, głos bloga, teksty z ekranu rolki",
+  "dlugosc_s": 14.64,
+  "format": "1080x1920 H.264 + AAC, faststart",
+  "okladka": "klatka 0",
+  "wygenerowano": "2026-11-28T13:41:45+00:00"
+}
