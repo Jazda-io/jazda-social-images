@@ -1,0 +1,32 @@
+{
+  "data": "2026-12-06",
+  "slot": "rano",
+  "publikacja": "08:00",
+  "scena": "mikolajki",
+  "typ_okazji": "swieto",
+  "id_pytania": 3195,
+  "link": "https://jazda.io/testy/wszystkie-pytania/3195",
+  "blog": "https://jazda.io/blog/zasniezone-szyby-i-lusterka-przed-jazda",
+  "pytanie": "Czy zaśnieżone szyby lub lusterka samochodu, którym zamierzasz kierować, utrudniają ocenę sytuacji na drodze?",
+  "poprawna_odpowiedz": "Tak",
+  "uzasadnienie": "Na zdjęciu szyba i lusterko auta są pokryte śniegiem. Pojazd w ruchu ma być tak utrzymany, żeby zapewniał kierowcy dostateczne pole widzenia.",
+  "podstawa": "art. 66 ust. 1 pkt 5 PoRD",
+  "numer_katalogu": 11509,
+  "punkty": 2,
+  "utwor": {
+    "plik": "nutcracker-sweet.mp3",
+    "tytul": "Nutcracker Sweet",
+    "autor": null,
+    "zrodlo": "Meta Sound Collection",
+    "licencja": "Meta Sound Collection - do uzytku na Facebooku i Instagramie, bez atrybucji",
+    "platformy": [
+      "facebook",
+      "instagram"
+    ]
+  },
+  "lektor": "ElevenLabs eleven_v3, głos bloga, teksty z ekranu rolki",
+  "dlugosc_s": 14.4,
+  "format": "1080x1920 H.264 + AAC, faststart",
+  "okladka": "klatka 0",
+  "wygenerowano": "2026-11-28T14:13:25+00:00"
+}

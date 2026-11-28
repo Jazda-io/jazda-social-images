@@ -1,0 +1,32 @@
+{
+  "data": "2026-12-10",
+  "slot": "rano",
+  "publikacja": "08:00",
+  "scena": "zwykly-osiedle",
+  "typ_okazji": "sezon",
+  "id_pytania": 1049,
+  "link": "https://jazda.io/testy/wszystkie-pytania/1049",
+  "blog": "https://jazda.io/blog/brak-pierwszenstwa-przed-wszystkimi-na-rownorzednym",
+  "pytanie": "Czy na tak oznakowanym skrzyżowaniu masz pierwszeństwo przed wszystkimi pojazdami?",
+  "poprawna_odpowiedz": "Nie",
+  "uzasadnienie": "Znak A-5 „skrzyżowanie dróg” ostrzega o skrzyżowaniu, na którym pierwszeństwo nie jest określone znakami. Zbliżając się do skrzyżowania, ustępujesz pierwszeństwa pojazdowi nadjeżdżającemu z prawej strony.",
+  "podstawa": "art. 25 ust. 1 PoRD, § 5 ust. 1 rozporządzenia o znakach",
+  "numer_katalogu": 6086,
+  "punkty": 3,
+  "utwor": {
+    "plik": "rise-up.mp3",
+    "tytul": "Rise Up",
+    "autor": null,
+    "zrodlo": "Meta Sound Collection",
+    "licencja": "Meta Sound Collection - do uzytku na Facebooku i Instagramie, bez atrybucji",
+    "platformy": [
+      "facebook",
+      "instagram"
+    ]
+  },
+  "lektor": "ElevenLabs eleven_v3, głos bloga, teksty z ekranu rolki",
+  "dlugosc_s": 14.64,
+  "format": "1080x1920 H.264 + AAC, faststart",
+  "okladka": "klatka 0",
+  "wygenerowano": "2026-11-28T14:13:41+00:00"
+}

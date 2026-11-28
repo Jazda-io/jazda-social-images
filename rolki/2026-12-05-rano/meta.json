@@ -1,0 +1,32 @@
+{
+  "data": "2026-12-05",
+  "slot": "rano",
+  "publikacja": "08:00",
+  "scena": "jesien-park",
+  "typ_okazji": "sezon",
+  "id_pytania": 2328,
+  "link": "https://jazda.io/testy/wszystkie-pytania/2328",
+  "blog": "https://jazda.io/blog/skret-w-prawo-brak-pierwszenstwa-przed-rowerzysta-przejazd",
+  "pytanie": "Czy w tej sytuacji po skręcie w prawo masz pierwszeństwo przed rowerzystą?",
+  "poprawna_odpowiedz": "Nie",
+  "uzasadnienie": "Przed Tobą rowerzystka jest już na przejeździe dla rowerów. Zbliżając się do przejazdu dla rowerów, musisz ustąpić pierwszeństwa rowerzyście, który znajduje się na przejeździe.",
+  "podstawa": "art. 27 ust. 1 PoRD",
+  "numer_katalogu": 8282,
+  "punkty": 3,
+  "utwor": {
+    "plik": "reflections-instrumental.mp3",
+    "tytul": "Reflections (Instrumental)",
+    "autor": null,
+    "zrodlo": "Meta Sound Collection",
+    "licencja": "Meta Sound Collection - do uzytku na Facebooku i Instagramie, bez atrybucji",
+    "platformy": [
+      "facebook",
+      "instagram"
+    ]
+  },
+  "lektor": "ElevenLabs eleven_v3, głos bloga, teksty z ekranu rolki",
+  "dlugosc_s": 13.44,
+  "format": "1080x1920 H.264 + AAC, faststart",
+  "okladka": "klatka 0",
+  "wygenerowano": "2026-11-28T14:13:20+00:00"
+}

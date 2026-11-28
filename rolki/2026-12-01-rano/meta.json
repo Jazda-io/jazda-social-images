@@ -1,0 +1,32 @@
+{
+  "data": "2026-12-01",
+  "slot": "rano",
+  "publikacja": "08:00",
+  "scena": "jesien-rondo-deszcz",
+  "typ_okazji": "sezon",
+  "id_pytania": 220,
+  "link": "https://jazda.io/testy/wszystkie-pytania/220",
+  "blog": "https://jazda.io/blog/kierunkowskaz-na-drodze-z-pierwszenstwem-zmieniajacej-kierunek",
+  "pytanie": "Zamierzasz kontynuować jazdę drogą z pierwszeństwem. Czy powinieneś użyć kierunkowskazu?",
+  "poprawna_odpowiedz": "Tak",
+  "uzasadnienie": "Tabliczka pod znakiem pokazuje, że droga z pierwszeństwem skręca w lewo. Jadąc nią dalej, zmieniasz kierunek jazdy, więc zawczasu włączasz kierunkowskaz.",
+  "podstawa": "art. 22 ust. 5 PoRD, § 43 ust. 2 rozporządzenia o znakach",
+  "numer_katalogu": 1685,
+  "punkty": 2,
+  "utwor": {
+    "plik": "spring-from-the-four-seasons-by-vivaldi.mp3",
+    "tytul": "Spring (From The Four Seasons By Vivaldi)",
+    "autor": null,
+    "zrodlo": "Meta Sound Collection",
+    "licencja": "Meta Sound Collection - do uzytku na Facebooku i Instagramie, bez atrybucji",
+    "platformy": [
+      "facebook",
+      "instagram"
+    ]
+  },
+  "lektor": "ElevenLabs eleven_v3, głos bloga, teksty z ekranu rolki",
+  "dlugosc_s": 14.33,
+  "format": "1080x1920 H.264 + AAC, faststart",
+  "okladka": "klatka 0",
+  "wygenerowano": "2026-11-28T14:13:04+00:00"
+}
