@@ -1,5 +1,7 @@
 {
   "data": "2026-11-30",
+  "slot": "popoludnie",
+  "publikacja": "16:00",
   "scena": "andrzejki",
   "typ_okazji": "swieto",
   "id_pytania": 3196,
@@ -23,8 +25,8 @@
     ]
   },
   "lektor": "ElevenLabs eleven_v3, głos bloga, teksty z ekranu rolki",
-  "dlugosc_s": 14.67,
+  "dlugosc_s": 14.74,
   "format": "1080x1920 H.264 + AAC, faststart",
   "okladka": "klatka 0",
-  "wygenerowano": "2026-11-28T13:26:53+00:00"
+  "wygenerowano": "2026-11-28T13:41:50+00:00"
 }
