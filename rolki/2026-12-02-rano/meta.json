@@ -1,0 +1,32 @@
+{
+  "data": "2026-12-02",
+  "slot": "rano",
+  "publikacja": "08:00",
+  "scena": "zwykly-osiedle",
+  "typ_okazji": "sezon",
+  "id_pytania": 2412,
+  "link": "https://jazda.io/testy/wszystkie-pytania/2412",
+  "blog": "https://jazda.io/blog/koniec-strefy-zamieszkania-wlaczanie-do-ruchu",
+  "pytanie": "Czy wyjeżdżając za te znaki informacyjne włączasz się do ruchu?",
+  "poprawna_odpowiedz": "Tak",
+  "uzasadnienie": "Te znaki oznaczają koniec strefy zamieszkania i koniec drogi wewnętrznej. Wjeżdżając na drogę ze strefy zamieszkania albo z drogi niebędącej drogą publiczną, włączasz się do ruchu.",
+  "podstawa": "art. 17 ust. 1 pkt 1 i ust. 2 PoRD, § 58 ust. 1 i 5 rozporządzenia o znakach",
+  "numer_katalogu": 8522,
+  "punkty": 1,
+  "utwor": {
+    "plik": "ta-na-na.mp3",
+    "tytul": "Ta Na Na",
+    "autor": null,
+    "zrodlo": "Meta Sound Collection",
+    "licencja": "Meta Sound Collection - do uzytku na Facebooku i Instagramie, bez atrybucji",
+    "platformy": [
+      "facebook",
+      "instagram"
+    ]
+  },
+  "lektor": "ElevenLabs eleven_v3, głos bloga, teksty z ekranu rolki",
+  "dlugosc_s": 13.68,
+  "format": "1080x1920 H.264 + AAC, faststart",
+  "okladka": "klatka 0",
+  "wygenerowano": "2026-11-28T14:13:08+00:00"
+}

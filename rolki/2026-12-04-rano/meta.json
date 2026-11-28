@@ -1,0 +1,32 @@
+{
+  "data": "2026-12-04",
+  "slot": "rano",
+  "publikacja": "08:00",
+  "scena": "barborka",
+  "typ_okazji": "swieto",
+  "id_pytania": 3683,
+  "link": "https://jazda.io/testy/wszystkie-pytania/3683",
+  "blog": "https://jazda.io/blog/znak-b25-zakaz-wyprzedzania-autobusu",
+  "pytanie": "Czy kierując samochodem osobowym wolno Ci za tym znakiem wyprzedzić autobus?",
+  "poprawna_odpowiedz": "Nie",
+  "uzasadnienie": "To znak B-25 „zakaz wyprzedzania”. Zabrania kierującym pojazdami silnikowymi wyprzedzania pojazdów silnikowych wielośladowych.",
+  "podstawa": "§ 23 ust. 1 rozporządzenia o znakach",
+  "numer_katalogu": 13752,
+  "punkty": 3,
+  "utwor": {
+    "plik": "be-happy-instrumental.mp3",
+    "tytul": "Be Happy (Instrumental)",
+    "autor": null,
+    "zrodlo": "Meta Sound Collection",
+    "licencja": "Meta Sound Collection - do uzytku na Facebooku i Instagramie, bez atrybucji",
+    "platformy": [
+      "facebook",
+      "instagram"
+    ]
+  },
+  "lektor": "ElevenLabs eleven_v3, głos bloga, teksty z ekranu rolki",
+  "dlugosc_s": 14.67,
+  "format": "1080x1920 H.264 + AAC, faststart",
+  "okladka": "klatka 0",
+  "wygenerowano": "2026-11-28T14:13:16+00:00"
+}

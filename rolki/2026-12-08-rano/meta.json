@@ -1,0 +1,32 @@
+{
+  "data": "2026-12-08",
+  "slot": "rano",
+  "publikacja": "08:00",
+  "scena": "jesien-latarnie",
+  "typ_okazji": "sezon",
+  "id_pytania": 162,
+  "link": "https://jazda.io/testy/wszystkie-pytania/162",
+  "blog": "https://jazda.io/blog/parkowanie-w-zatoce-autobusowej",
+  "pytanie": "Czy wolno Ci zaparkować pojazd w tej zatoce?",
+  "poprawna_odpowiedz": "Nie",
+  "uzasadnienie": "To przystanek autobusowy z zatoką, oznaczony znakiem D-15. Przepis zabrania zatrzymania pojazdu na przystanku z zatoką na całej jej długości.",
+  "podstawa": "art. 49 ust. 1 pkt 9 PoRD, § 51 ust. 1 rozporządzenia o znakach",
+  "numer_katalogu": 1461,
+  "punkty": 2,
+  "utwor": {
+    "plik": "march-madness.mp3",
+    "tytul": "March Madness",
+    "autor": null,
+    "zrodlo": "Meta Sound Collection",
+    "licencja": "Meta Sound Collection - do uzytku na Facebooku i Instagramie, bez atrybucji",
+    "platformy": [
+      "facebook",
+      "instagram"
+    ]
+  },
+  "lektor": "ElevenLabs eleven_v3, głos bloga, teksty z ekranu rolki",
+  "dlugosc_s": 12.92,
+  "format": "1080x1920 H.264 + AAC, faststart",
+  "okladka": "klatka 0",
+  "wygenerowano": "2026-11-28T14:13:32+00:00"
+}

@@ -1,0 +1,32 @@
+{
+  "data": "2026-11-30",
+  "slot": "rano",
+  "publikacja": "08:00",
+  "scena": "andrzejki",
+  "typ_okazji": "swieto",
+  "id_pytania": 2804,
+  "link": "https://jazda.io/testy/wszystkie-pytania/2804",
+  "blog": "https://jazda.io/blog/swiatla-drogowe-kiedy-wolno-uzywac",
+  "pytanie": "Czy w widocznej sytuacji kierujący może włączyć światła drogowe?",
+  "poprawna_odpowiedz": "Nie",
+  "uzasadnienie": "Światła drogowe możesz włączyć od zmierzchu do świtu, na nieoświetlonej drodze, o ile nie oślepisz innych. Na zdjęciu jest dzień, a z przeciwka jadą auta.",
+  "podstawa": "art. 51 ust. 3 PoRD",
+  "numer_katalogu": 10779,
+  "punkty": 1,
+  "utwor": {
+    "plik": "rise-up.mp3",
+    "tytul": "Rise Up",
+    "autor": null,
+    "zrodlo": "Meta Sound Collection",
+    "licencja": "Meta Sound Collection - do uzytku na Facebooku i Instagramie, bez atrybucji",
+    "platformy": [
+      "facebook",
+      "instagram"
+    ]
+  },
+  "lektor": "ElevenLabs eleven_v3, głos bloga, teksty z ekranu rolki",
+  "dlugosc_s": 14.17,
+  "format": "1080x1920 H.264 + AAC, faststart",
+  "okladka": "klatka 0",
+  "wygenerowano": "2026-11-28T14:13:00+00:00"
+}

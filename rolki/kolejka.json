@@ -1,12 +1,12 @@
 {
   "publikacja": "rolki",
   "opis": "Kolejka rolek v3. Dwie paczki na dzień: rolki/<data>/ (slot popoludnie, 16:00) i rolki/<data>-rano/ (slot rano, 08:00). Statusy: gotowa, opublikowana, pominieta. Rolki robi rutyna Claude (jazda-excel/social/v3/RUTYNA-CLAUDE.md), publikuje Publisher. Pole publikacja: rolki albo v1 (przełącza właściciel komendą TRYB u Publishera).",
-  "zaktualizowano": "2026-11-28T13:41:50+00:00",
+  "zaktualizowano": "2026-11-28T14:13:41+00:00",
   "liczone_od": "2026-11-28",
   "zapas_dni": 13,
   "ostatnia_gotowa": "2026-12-10",
-  "zapas_rano_dni": 2,
-  "ostatnia_gotowa_rano": "2026-11-29",
+  "zapas_rano_dni": 13,
+  "ostatnia_gotowa_rano": "2026-12-10",
   "rolki": [
     {
       "data": "2026-11-26",
@@ -59,11 +59,27 @@
       "katalog": "rolki/2026-11-30/"
     },
     {
+      "data": "2026-11-30",
+      "slot": "rano",
+      "status": "gotowa",
+      "scena": "andrzejki",
+      "id_pytania": 2804,
+      "katalog": "rolki/2026-11-30-rano/"
+    },
+    {
       "data": "2026-12-01",
       "status": "gotowa",
       "scena": "jesien-rondo-deszcz",
       "id_pytania": 2563,
       "katalog": "rolki/2026-12-01/"
+    },
+    {
+      "data": "2026-12-01",
+      "slot": "rano",
+      "status": "gotowa",
+      "scena": "jesien-rondo-deszcz",
+      "id_pytania": 220,
+      "katalog": "rolki/2026-12-01-rano/"
     },
     {
       "data": "2026-12-02",
@@ -73,11 +89,27 @@
       "katalog": "rolki/2026-12-02/"
     },
     {
+      "data": "2026-12-02",
+      "slot": "rano",
+      "status": "gotowa",
+      "scena": "zwykly-osiedle",
+      "id_pytania": 2412,
+      "katalog": "rolki/2026-12-02-rano/"
+    },
+    {
       "data": "2026-12-03",
       "status": "gotowa",
       "scena": "zwykly-miasto",
       "id_pytania": 9,
       "katalog": "rolki/2026-12-03/"
+    },
+    {
+      "data": "2026-12-03",
+      "slot": "rano",
+      "status": "gotowa",
+      "scena": "zwykly-miasto",
+      "id_pytania": 15,
+      "katalog": "rolki/2026-12-03-rano/"
     },
     {
       "data": "2026-12-04",
@@ -87,11 +119,27 @@
       "katalog": "rolki/2026-12-04/"
     },
     {
+      "data": "2026-12-04",
+      "slot": "rano",
+      "status": "gotowa",
+      "scena": "barborka",
+      "id_pytania": 3683,
+      "katalog": "rolki/2026-12-04-rano/"
+    },
+    {
       "data": "2026-12-05",
       "status": "gotowa",
       "scena": "jesien-park",
       "id_pytania": 57,
       "katalog": "rolki/2026-12-05/"
+    },
+    {
+      "data": "2026-12-05",
+      "slot": "rano",
+      "status": "gotowa",
+      "scena": "jesien-park",
+      "id_pytania": 2328,
+      "katalog": "rolki/2026-12-05-rano/"
     },
     {
       "data": "2026-12-06",
@@ -101,11 +149,27 @@
       "katalog": "rolki/2026-12-06/"
     },
     {
+      "data": "2026-12-06",
+      "slot": "rano",
+      "status": "gotowa",
+      "scena": "mikolajki",
+      "id_pytania": 3195,
+      "katalog": "rolki/2026-12-06-rano/"
+    },
+    {
       "data": "2026-12-07",
       "status": "gotowa",
       "scena": "jesien-las",
       "id_pytania": 2319,
       "katalog": "rolki/2026-12-07/"
+    },
+    {
+      "data": "2026-12-07",
+      "slot": "rano",
+      "status": "gotowa",
+      "scena": "jesien-las",
+      "id_pytania": 1135,
+      "katalog": "rolki/2026-12-07-rano/"
     },
     {
       "data": "2026-12-08",
@@ -115,6 +179,14 @@
       "katalog": "rolki/2026-12-08/"
     },
     {
+      "data": "2026-12-08",
+      "slot": "rano",
+      "status": "gotowa",
+      "scena": "jesien-latarnie",
+      "id_pytania": 162,
+      "katalog": "rolki/2026-12-08-rano/"
+    },
+    {
       "data": "2026-12-09",
       "status": "gotowa",
       "scena": "jesien-rondo-deszcz",
@@ -122,11 +194,27 @@
       "katalog": "rolki/2026-12-09/"
     },
     {
+      "data": "2026-12-09",
+      "slot": "rano",
+      "status": "gotowa",
+      "scena": "jesien-rondo-deszcz",
+      "id_pytania": 2089,
+      "katalog": "rolki/2026-12-09-rano/"
+    },
+    {
       "data": "2026-12-10",
       "status": "gotowa",
       "scena": "zwykly-osiedle",
       "id_pytania": 3042,
       "katalog": "rolki/2026-12-10/"
+    },
+    {
+      "data": "2026-12-10",
+      "slot": "rano",
+      "status": "gotowa",
+      "scena": "zwykly-osiedle",
+      "id_pytania": 1049,
+      "katalog": "rolki/2026-12-10-rano/"
     }
   ],
   "tiktok": "v1 (od 27.11.2026: TikTok dostaje post v1 od Social, IG i FB rolke z kolejki)"

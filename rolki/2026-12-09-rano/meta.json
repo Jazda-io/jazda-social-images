@@ -1,0 +1,32 @@
+{
+  "data": "2026-12-09",
+  "slot": "rano",
+  "publikacja": "08:00",
+  "scena": "jesien-rondo-deszcz",
+  "typ_okazji": "sezon",
+  "id_pytania": 2089,
+  "link": "https://jazda.io/testy/wszystkie-pytania/2089",
+  "blog": "https://jazda.io/blog/swiatla-do-jazdy-dziennej-a-deszcz-i-ograniczona-widocznosc",
+  "pytanie": "Czy w tych warunkach atmosferycznych masz prawo jechać z włączonymi światłami do jazdy dziennej?",
+  "poprawna_odpowiedz": "Nie",
+  "uzasadnienie": "Światła do jazdy dziennej możesz używać od świtu do zmierzchu, tylko w warunkach normalnej przejrzystości powietrza. Na zdjęciu leje deszcz, a opady atmosferyczne zmniejszają przejrzystość powietrza.",
+  "podstawa": "art. 51 ust. 2 i art. 30 ust. 1 pkt 1 PoRD",
+  "numer_katalogu": 7466,
+  "punkty": 1,
+  "utwor": {
+    "plik": "perfect-instrumental.mp3",
+    "tytul": "Perfect (Instrumental)",
+    "autor": null,
+    "zrodlo": "Meta Sound Collection",
+    "licencja": "Meta Sound Collection - do uzytku na Facebooku i Instagramie, bez atrybucji",
+    "platformy": [
+      "facebook",
+      "instagram"
+    ]
+  },
+  "lektor": "ElevenLabs eleven_v3, głos bloga, teksty z ekranu rolki",
+  "dlugosc_s": 14.22,
+  "format": "1080x1920 H.264 + AAC, faststart",
+  "okladka": "klatka 0",
+  "wygenerowano": "2026-11-28T14:13:37+00:00"
+}

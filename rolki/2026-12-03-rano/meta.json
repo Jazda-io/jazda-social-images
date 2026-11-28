@@ -1,0 +1,32 @@
+{
+  "data": "2026-12-03",
+  "slot": "rano",
+  "publikacja": "08:00",
+  "scena": "zwykly-miasto",
+  "typ_okazji": "sezon",
+  "id_pytania": 15,
+  "link": "https://jazda.io/testy/wszystkie-pytania/15",
+  "blog": "https://jazda.io/blog/tabliczka-nie-dotyczy-rowerow-znak-d-3",
+  "pytanie": "Czy na tej drodze możesz spodziewać się rowerzystów nadjeżdżających z przeciwka?",
+  "poprawna_odpowiedz": "Tak",
+  "uzasadnienie": "To znak D-3 „droga jednokierunkowa” z tabliczką „Nie dotyczy” i symbolem roweru. Taka tabliczka wskazuje, że ruch rowerów odbywa się w dwóch kierunkach.",
+  "podstawa": "§ 44 ust. 1 i 2 rozporządzenia o znakach",
+  "numer_katalogu": 589,
+  "punkty": 1,
+  "utwor": {
+    "plik": "shine-instrumental.mp3",
+    "tytul": "Shine (Instrumental)",
+    "autor": null,
+    "zrodlo": "Meta Sound Collection",
+    "licencja": "Meta Sound Collection - do uzytku na Facebooku i Instagramie, bez atrybucji",
+    "platformy": [
+      "facebook",
+      "instagram"
+    ]
+  },
+  "lektor": "ElevenLabs eleven_v3, głos bloga, teksty z ekranu rolki",
+  "dlugosc_s": 13.6,
+  "format": "1080x1920 H.264 + AAC, faststart",
+  "okladka": "klatka 0",
+  "wygenerowano": "2026-11-28T14:13:12+00:00"
+}
