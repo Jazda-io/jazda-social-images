@@ -1,0 +1,32 @@
+{
+  "data": "2026-12-12",
+  "slot": "rano",
+  "publikacja": "08:00",
+  "scena": "jesien-park",
+  "typ_okazji": "sezon",
+  "id_pytania": 1144,
+  "link": "https://jazda.io/testy/wszystkie-pytania/1144",
+  "blog": "https://jazda.io/blog/sygnal-dzwiekowy-dozwolony-przy-bezposrednim-niebezpieczenstwie",
+  "pytanie": "Czy masz prawo użyć sygnału dźwiękowego, by ostrzec innych przed bezpośrednim niebezpieczeństwem?",
+  "poprawna_odpowiedz": "Tak",
+  "uzasadnienie": "Kierujący może używać sygnału dźwiękowego, gdy zachodzi konieczność ostrzeżenia o niebezpieczeństwie. Na obszarze zabudowanym wolno go użyć, gdy jest to konieczne w związku z bezpośrednim niebezpieczeństwem.",
+  "podstawa": "art. 29 ust. 1 i ust. 2 pkt 2 PoRD",
+  "numer_katalogu": 6217,
+  "punkty": 1,
+  "utwor": {
+    "plik": "kiss-of-spring.mp3",
+    "tytul": "Kiss Of Spring",
+    "autor": null,
+    "zrodlo": "Meta Sound Collection",
+    "licencja": "Meta Sound Collection - do uzytku na Facebooku i Instagramie, bez atrybucji",
+    "platformy": [
+      "facebook",
+      "instagram"
+    ]
+  },
+  "lektor": "ElevenLabs eleven_v3, głos bloga, teksty z ekranu rolki",
+  "dlugosc_s": 14.87,
+  "format": "1080x1920 H.264 + AAC, faststart",
+  "okladka": "klatka 0",
+  "wygenerowano": "2026-11-29T14:27:25+00:00"
+}

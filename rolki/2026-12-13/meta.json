@@ -1,0 +1,32 @@
+{
+  "data": "2026-12-13",
+  "slot": "popoludnie",
+  "publikacja": "16:00",
+  "scena": "jarmarki-swiateczne",
+  "typ_okazji": "swieto",
+  "id_pytania": 3334,
+  "link": "https://jazda.io/testy/wszystkie-pytania/3334",
+  "blog": "https://jazda.io/blog/postoj-w-strefie-zamieszkania-gdzie-wolno",
+  "pytanie": "Czy w strefie zamieszkania dozwolone jest zatrzymanie pojazdu?",
+  "poprawna_odpowiedz": "Tak",
+  "uzasadnienie": "W strefie zamieszkania przepis zakazuje postoju w innym miejscu niż wyznaczone w tym celu. Zatrzymania pojazdu ten zakaz nie obejmuje.",
+  "podstawa": "art. 49 ust. 2 pkt 4 PoRD",
+  "numer_katalogu": 13213,
+  "punkty": 2,
+  "utwor": {
+    "plik": "nutcracker-sweet.mp3",
+    "tytul": "Nutcracker Sweet",
+    "autor": null,
+    "zrodlo": "Meta Sound Collection",
+    "licencja": "Meta Sound Collection - do uzytku na Facebooku i Instagramie, bez atrybucji",
+    "platformy": [
+      "facebook",
+      "instagram"
+    ]
+  },
+  "lektor": "ElevenLabs eleven_v3, głos bloga, teksty z ekranu rolki",
+  "dlugosc_s": 13.67,
+  "format": "1080x1920 H.264 + AAC, faststart",
+  "okladka": "klatka 0",
+  "wygenerowano": "2026-11-29T14:27:30+00:00"
+}

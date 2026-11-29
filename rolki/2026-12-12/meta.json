@@ -1,0 +1,32 @@
+{
+  "data": "2026-12-12",
+  "slot": "popoludnie",
+  "publikacja": "16:00",
+  "scena": "jesien-park",
+  "typ_okazji": "sezon",
+  "id_pytania": 1180,
+  "link": "https://jazda.io/testy/wszystkie-pytania/1180",
+  "blog": "https://jazda.io/blog/rowerzysta-wyprzedza-wolne-pojazdy-z-prawej-strony",
+  "pytanie": "Czy kierujący rowerem może wyprzedzać jadące powoli pojazdy z ich prawej strony?",
+  "poprawna_odpowiedz": "Tak",
+  "uzasadnienie": "Kierujący rowerem może wyprzedzać inne niż rower powoli jadące pojazdy z ich prawej strony.",
+  "podstawa": "art. 24 ust. 12 PoRD",
+  "numer_katalogu": 6269,
+  "punkty": 3,
+  "utwor": {
+    "plik": "spring-from-the-four-seasons-by-vivaldi.mp3",
+    "tytul": "Spring (From The Four Seasons By Vivaldi)",
+    "autor": null,
+    "zrodlo": "Meta Sound Collection",
+    "licencja": "Meta Sound Collection - do uzytku na Facebooku i Instagramie, bez atrybucji",
+    "platformy": [
+      "facebook",
+      "instagram"
+    ]
+  },
+  "lektor": "ElevenLabs eleven_v3, głos bloga, teksty z ekranu rolki",
+  "dlugosc_s": 14.48,
+  "format": "1080x1920 H.264 + AAC, faststart",
+  "okladka": "klatka 0",
+  "wygenerowano": "2026-11-29T14:27:21+00:00"
+}

@@ -1,0 +1,32 @@
+{
+  "data": "2026-12-14",
+  "slot": "popoludnie",
+  "publikacja": "16:00",
+  "scena": "jesien-las",
+  "typ_okazji": "sezon",
+  "id_pytania": 1007,
+  "link": "https://jazda.io/testy/wszystkie-pytania/1007",
+  "blog": "https://jazda.io/blog/znak-d9-autostrada-maksymalna-predkosc",
+  "pytanie": "Czy maksymalna prędkość, z jaką możesz jechać samochodem osobowym na drodze za tym znakiem wynosi 120 km/h?",
+  "poprawna_odpowiedz": "Nie",
+  "uzasadnienie": "Znak D-9 oznacza początek lub kontynuację autostrady. Na autostradzie prędkość dopuszczalna samochodu osobowego wynosi 140 km/h.",
+  "podstawa": "art. 20 ust. 3 pkt 1 lit. a PoRD, § 48 ust. 2 rozporządzenia o znakach",
+  "numer_katalogu": 6029,
+  "punkty": 1,
+  "utwor": {
+    "plik": "ta-na-na.mp3",
+    "tytul": "Ta Na Na",
+    "autor": null,
+    "zrodlo": "Meta Sound Collection",
+    "licencja": "Meta Sound Collection - do uzytku na Facebooku i Instagramie, bez atrybucji",
+    "platformy": [
+      "facebook",
+      "instagram"
+    ]
+  },
+  "lektor": "ElevenLabs eleven_v3, głos bloga, teksty z ekranu rolki",
+  "dlugosc_s": 14.74,
+  "format": "1080x1920 H.264 + AAC, faststart",
+  "okladka": "klatka 0",
+  "wygenerowano": "2026-11-29T14:27:39+00:00"
+}

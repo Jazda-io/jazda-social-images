@@ -1,0 +1,32 @@
+{
+  "data": "2026-12-13",
+  "slot": "rano",
+  "publikacja": "08:00",
+  "scena": "jarmarki-swiateczne",
+  "typ_okazji": "swieto",
+  "id_pytania": 2322,
+  "link": "https://jazda.io/testy/wszystkie-pytania/2322",
+  "blog": "https://jazda.io/blog/czerwone-swiatlo-zakaz-mimo-braku-ruchu",
+  "pytanie": "Czy w tej sytuacji masz prawo wjechać za sygnalizator, jeżeli nie utrudnisz ruchu pieszym?",
+  "poprawna_odpowiedz": "Nie",
+  "uzasadnienie": "Na zdjęciu sygnalizator nadaje sygnał czerwony. Sygnał czerwony oznacza zakaz wjazdu za sygnalizator.",
+  "podstawa": "§ 95 ust. 1 pkt 3 rozporządzenia o znakach",
+  "numer_katalogu": 8251,
+  "punkty": 2,
+  "utwor": {
+    "plik": "nutcracker-sweet.mp3",
+    "tytul": "Nutcracker Sweet",
+    "autor": null,
+    "zrodlo": "Meta Sound Collection",
+    "licencja": "Meta Sound Collection - do uzytku na Facebooku i Instagramie, bez atrybucji",
+    "platformy": [
+      "facebook",
+      "instagram"
+    ]
+  },
+  "lektor": "ElevenLabs eleven_v3, głos bloga, teksty z ekranu rolki",
+  "dlugosc_s": 14.48,
+  "format": "1080x1920 H.264 + AAC, faststart",
+  "okladka": "klatka 0",
+  "wygenerowano": "2026-11-29T14:27:34+00:00"
+}
