@@ -1,11 +1,11 @@
 {
   "publikacja": "rolki",
   "opis": "Kolejka rolek v3. Dwie paczki na dzień: rolki/<data>/ (slot popoludnie, 16:00) i rolki/<data>-rano/ (slot rano, 08:00). Statusy: gotowa, opublikowana, pominieta. Rolki robi rutyna Claude (jazda-excel/social/v3/RUTYNA-CLAUDE.md), publikuje Publisher. Pole publikacja: rolki albo v1 (przełącza właściciel komendą TRYB u Publishera).",
-  "zaktualizowano": "2026-12-01T07:22:27+00:00",
+  "zaktualizowano": "2026-12-01T10:44:36+00:00",
   "liczone_od": "2026-12-01",
   "zapas_dni": 14,
   "ostatnia_gotowa": "2026-12-14",
-  "zapas_rano_dni": 13,
+  "zapas_rano_dni": 14,
   "ostatnia_gotowa_rano": "2026-12-14",
   "rolki": [
     {
@@ -85,8 +85,9 @@
     },
     {
       "data": "2026-12-01",
+      "slot": "popoludnie",
       "status": "gotowa",
-      "scena": "jesien-rondo-deszcz",
+      "scena": "jesien-latarnie",
       "id_pytania": 2563,
       "katalog": "rolki/2026-12-01/"
     },
@@ -112,7 +113,7 @@
       "data": "2026-12-02",
       "slot": "rano",
       "status": "gotowa",
-      "scena": "zwykly-osiedle",
+      "scena": "jesien-las",
       "id_pytania": 2412,
       "katalog": "rolki/2026-12-02-rano/"
     },
@@ -127,7 +128,7 @@
       "data": "2026-12-03",
       "slot": "rano",
       "status": "gotowa",
-      "scena": "zwykly-miasto",
+      "scena": "jesien-latarnie",
       "id_pytania": 15,
       "katalog": "rolki/2026-12-03-rano/"
     },
@@ -142,7 +143,7 @@
       "data": "2026-12-04",
       "slot": "rano",
       "status": "gotowa",
-      "scena": "barborka",
+      "scena": "jesien-rondo-deszcz",
       "id_pytania": 3683,
       "katalog": "rolki/2026-12-04-rano/"
     },
@@ -157,7 +158,7 @@
       "data": "2026-12-05",
       "slot": "rano",
       "status": "gotowa",
-      "scena": "jesien-park",
+      "scena": "zwykly-osiedle",
       "id_pytania": 2328,
       "katalog": "rolki/2026-12-05-rano/"
     },
@@ -172,7 +173,7 @@
       "data": "2026-12-06",
       "slot": "rano",
       "status": "gotowa",
-      "scena": "mikolajki",
+      "scena": "zwykly-miasto",
       "id_pytania": 3195,
       "katalog": "rolki/2026-12-06-rano/"
     },
@@ -187,7 +188,7 @@
       "data": "2026-12-07",
       "slot": "rano",
       "status": "gotowa",
-      "scena": "jesien-las",
+      "scena": "jesien-park",
       "id_pytania": 1135,
       "katalog": "rolki/2026-12-07-rano/"
     },
@@ -202,7 +203,7 @@
       "data": "2026-12-08",
       "slot": "rano",
       "status": "gotowa",
-      "scena": "jesien-latarnie",
+      "scena": "zwykly-osiedle",
       "id_pytania": 162,
       "katalog": "rolki/2026-12-08-rano/"
     },
@@ -217,7 +218,7 @@
       "data": "2026-12-09",
       "slot": "rano",
       "status": "gotowa",
-      "scena": "jesien-rondo-deszcz",
+      "scena": "zwykly-miasto",
       "id_pytania": 2089,
       "katalog": "rolki/2026-12-09-rano/"
     },
@@ -232,7 +233,7 @@
       "data": "2026-12-10",
       "slot": "rano",
       "status": "gotowa",
-      "scena": "zwykly-osiedle",
+      "scena": "jesien-park",
       "id_pytania": 1049,
       "katalog": "rolki/2026-12-10-rano/"
     },
@@ -248,7 +249,7 @@
       "data": "2026-12-11",
       "slot": "rano",
       "status": "gotowa",
-      "scena": "zwykly-miasto",
+      "scena": "jesien-las",
       "id_pytania": 981,
       "katalog": "rolki/2026-12-11-rano/"
     },
@@ -264,7 +265,7 @@
       "data": "2026-12-12",
       "slot": "rano",
       "status": "gotowa",
-      "scena": "jesien-park",
+      "scena": "jesien-latarnie",
       "id_pytania": 1144,
       "katalog": "rolki/2026-12-12-rano/"
     },
@@ -280,7 +281,7 @@
       "data": "2026-12-13",
       "slot": "rano",
       "status": "gotowa",
-      "scena": "jarmarki-swiateczne",
+      "scena": "jesien-latarnie",
       "id_pytania": 2322,
       "katalog": "rolki/2026-12-13-rano/"
     },
@@ -296,7 +297,7 @@
       "data": "2026-12-14",
       "slot": "rano",
       "status": "gotowa",
-      "scena": "jesien-las",
+      "scena": "jesien-rondo-deszcz",
       "id_pytania": 2306,
       "katalog": "rolki/2026-12-14-rano/"
     }
