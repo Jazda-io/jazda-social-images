@@ -130,10 +130,13 @@
     },
     {
       "data": "2026-12-03",
-      "status": "gotowa",
+      "status": "opublikowana",
       "scena": "zwykly-miasto",
       "id_pytania": 9,
-      "katalog": "rolki/2026-12-03/"
+      "katalog": "rolki/2026-12-03/",
+      "opublikowano": "2026-12-03T14:59:39Z",
+      "instagram": "https://www.instagram.com/reel/DgfZi_FvZo5/",
+      "x": "2128504641704927269"
     },
     {
       "data": "2026-12-03",
