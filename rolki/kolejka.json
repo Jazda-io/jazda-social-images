@@ -151,10 +151,13 @@
     },
     {
       "data": "2026-12-04",
-      "status": "gotowa",
+      "status": "opublikowana",
       "scena": "barborka",
       "id_pytania": 535,
-      "katalog": "rolki/2026-12-04/"
+      "katalog": "rolki/2026-12-04/",
+      "opublikowano": "2026-12-04T14:51:40Z",
+      "instagram": "https://www.instagram.com/reel/Dgh9bDxx2MS/",
+      "x": "2128865026349920656"
     },
     {
       "data": "2026-12-04",
