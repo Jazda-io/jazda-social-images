@@ -179,10 +179,12 @@
     {
       "data": "2026-12-05",
       "slot": "rano",
-      "status": "gotowa",
+      "status": "opublikowana",
       "scena": "zwykly-osiedle",
       "id_pytania": 2328,
-      "katalog": "rolki/2026-12-05-rano/"
+      "katalog": "rolki/2026-12-05-rano/",
+      "opublikowano": "2026-12-05T06:52:21Z",
+      "instagram": "https://www.instagram.com/reel/DgjrXlQTmn9/"
     },
     {
       "data": "2026-12-06",
