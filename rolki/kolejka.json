@@ -1,7 +1,7 @@
 {
   "publikacja": "rolki",
   "opis": "Kolejka rolek v3. Dwie paczki na dzień: rolki/<data>/ (slot popoludnie, 16:00) i rolki/<data>-rano/ (slot rano, 08:00). Statusy: gotowa, opublikowana, pominieta. Rolki robi rutyna Claude (jazda-excel/social/v3/RUTYNA-CLAUDE.md), publikuje Publisher. Pole publikacja: rolki albo v1 (przełącza właściciel komendą TRYB u Publishera).",
-  "zaktualizowano": "2026-12-06T13:09:41+00:00",
+  "zaktualizowano": "2026-12-06T13:12:30+00:00",
   "liczone_od": "2026-12-06",
   "zapas_dni": 16,
   "ostatnia_gotowa": "2026-12-21",
@@ -242,8 +242,9 @@
     },
     {
       "data": "2026-12-09",
+      "slot": "popoludnie",
       "status": "gotowa",
-      "scena": "jesien-rondo-deszcz",
+      "scena": "zima-miasto",
       "id_pytania": 1114,
       "katalog": "rolki/2026-12-09/"
     },
@@ -251,14 +252,15 @@
       "data": "2026-12-09",
       "slot": "rano",
       "status": "gotowa",
-      "scena": "zwykly-miasto",
+      "scena": "zima-autostrada",
       "id_pytania": 2089,
       "katalog": "rolki/2026-12-09-rano/"
     },
     {
       "data": "2026-12-10",
+      "slot": "popoludnie",
       "status": "gotowa",
-      "scena": "zwykly-osiedle",
+      "scena": "zima-wies",
       "id_pytania": 3042,
       "katalog": "rolki/2026-12-10/"
     },
@@ -266,7 +268,7 @@
       "data": "2026-12-10",
       "slot": "rano",
       "status": "gotowa",
-      "scena": "jesien-park",
+      "scena": "zima-parking",
       "id_pytania": 1049,
       "katalog": "rolki/2026-12-10-rano/"
     },
