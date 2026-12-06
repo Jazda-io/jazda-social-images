@@ -1,0 +1,32 @@
+{
+  "data": "2026-12-20",
+  "slot": "rano",
+  "publikacja": "08:00",
+  "scena": "jesien-rondo-deszcz",
+  "typ_okazji": "sezon",
+  "id_pytania": 1864,
+  "link": "https://jazda.io/testy/wszystkie-pytania/1864",
+  "blog": "https://jazda.io/blog/zawracanie-na-rondzie-z-lewego-pasa-ruchu",
+  "pytanie": "Czy na tym skrzyżowaniu możesz zawrócić z lewego pasa ruchu?",
+  "poprawna_odpowiedz": "Tak",
+  "uzasadnienie": "Na skrajnym lewym pasie jest strzałka na wprost i w lewo. Strzałka do skręcania w lewo na skrajnym lewym pasie ruchu oznacza także zezwolenie na zawracanie, chyba że zabrania tego znak B-23 albo ruch kieruje sygnalizator S-3.",
+  "podstawa": "§ 87 ust. 2 rozporządzenia o znakach",
+  "numer_katalogu": 7150,
+  "punkty": 2,
+  "utwor": {
+    "plik": "reflections-instrumental.mp3",
+    "tytul": "Reflections (Instrumental)",
+    "autor": null,
+    "zrodlo": "Meta Sound Collection",
+    "licencja": "Meta Sound Collection - do uzytku na Facebooku i Instagramie, bez atrybucji",
+    "platformy": [
+      "facebook",
+      "instagram"
+    ]
+  },
+  "lektor": "ElevenLabs eleven_v3, głos bloga, teksty z ekranu rolki",
+  "dlugosc_s": 12.77,
+  "format": "1080x1920 H.264 + AAC, faststart",
+  "okladka": "klatka 0",
+  "wygenerowano": "2026-12-06T03:11:21+00:00"
+}

@@ -1,0 +1,32 @@
+{
+  "data": "2026-12-21",
+  "slot": "rano",
+  "publikacja": "08:00",
+  "scena": "zima-autostrada",
+  "typ_okazji": "sezon",
+  "id_pytania": 1136,
+  "link": "https://jazda.io/testy/wszystkie-pytania/1136",
+  "blog": "https://jazda.io/blog/zakaz-cofania-pojazdem-na-drodze-ekspresowej-dwujezdniowej",
+  "pytanie": "Czy masz prawo cofać pojazdem na drodze ekspresowej?",
+  "poprawna_odpowiedz": "Nie",
+  "uzasadnienie": "Przepis zabrania cofania pojazdem w tunelu, na moście, wiadukcie, autostradzie lub drodze ekspresowej.",
+  "podstawa": "art. 23 ust. 2 PoRD",
+  "numer_katalogu": 6207,
+  "punkty": 2,
+  "utwor": {
+    "plik": "kiss-of-spring.mp3",
+    "tytul": "Kiss Of Spring",
+    "autor": null,
+    "zrodlo": "Meta Sound Collection",
+    "licencja": "Meta Sound Collection - do uzytku na Facebooku i Instagramie, bez atrybucji",
+    "platformy": [
+      "facebook",
+      "instagram"
+    ]
+  },
+  "lektor": "ElevenLabs eleven_v3, głos bloga, teksty z ekranu rolki",
+  "dlugosc_s": 12.22,
+  "format": "1080x1920 H.264 + AAC, faststart",
+  "okladka": "klatka 0",
+  "wygenerowano": "2026-12-06T03:11:28+00:00"
+}

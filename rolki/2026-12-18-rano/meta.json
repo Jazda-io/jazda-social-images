@@ -1,0 +1,32 @@
+{
+  "data": "2026-12-18",
+  "slot": "rano",
+  "publikacja": "08:00",
+  "scena": "jesien-las",
+  "typ_okazji": "sezon",
+  "id_pytania": 195,
+  "link": "https://jazda.io/testy/wszystkie-pytania/195",
+  "blog": "https://jazda.io/blog/do-kiedy-obowiazuje-znak-ograniczenia-predkosci",
+  "pytanie": "Czy zakaz określony tym znakiem obowiązuje Cię do najbliższego skrzyżowania?",
+  "poprawna_odpowiedz": "Tak",
+  "uzasadnienie": "Na zdjęciu stoi znak B-33 z ograniczeniem do 30 km/h. Jeżeli taki zakaz nie zostanie wcześniej odwołany znakiem oznaczającym koniec zakazu, obowiązuje do najbliższego skrzyżowania. Wyjątkiem jest skrzyżowanie na drodze dwujezdniowej, na którym wlot drogi poprzecznej jest tylko z lewej strony i nie ma połączenia z prawą jezdnią.",
+  "podstawa": "§ 32 ust. 2 i § 27 ust. 1 rozporządzenia o znakach",
+  "numer_katalogu": 1540,
+  "punkty": 3,
+  "utwor": {
+    "plik": "ta-na-na.mp3",
+    "tytul": "Ta Na Na",
+    "autor": null,
+    "zrodlo": "Meta Sound Collection",
+    "licencja": "Meta Sound Collection - do uzytku na Facebooku i Instagramie, bez atrybucji",
+    "platformy": [
+      "facebook",
+      "instagram"
+    ]
+  },
+  "lektor": "ElevenLabs eleven_v3, głos bloga, teksty z ekranu rolki",
+  "dlugosc_s": 14.01,
+  "format": "1080x1920 H.264 + AAC, faststart",
+  "okladka": "klatka 0",
+  "wygenerowano": "2026-12-06T03:11:06+00:00"
+}

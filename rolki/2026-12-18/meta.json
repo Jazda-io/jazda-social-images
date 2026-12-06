@@ -1,0 +1,32 @@
+{
+  "data": "2026-12-18",
+  "slot": "popoludnie",
+  "publikacja": "16:00",
+  "scena": "zwykly-miasto",
+  "typ_okazji": "sezon",
+  "id_pytania": 2377,
+  "link": "https://jazda.io/testy/wszystkie-pytania/2377",
+  "blog": "https://jazda.io/blog/znak-b23-a-skret-w-lewo-na-skrzyzowaniu",
+  "pytanie": "Czy widoczny znak zakazu zabrania skręcania w lewo na skrzyżowaniu?",
+  "poprawna_odpowiedz": "Nie",
+  "uzasadnienie": "Na zdjęciu jest znak B-23 „zakaz zawracania”. Zabrania on zawracania do najbliższego skrzyżowania włącznie, a skręcania w lewo nie zabrania.",
+  "podstawa": "§ 22 ust. 5 rozporządzenia o znakach",
+  "numer_katalogu": 8393,
+  "punkty": 3,
+  "utwor": {
+    "plik": "march-madness.mp3",
+    "tytul": "March Madness",
+    "autor": null,
+    "zrodlo": "Meta Sound Collection",
+    "licencja": "Meta Sound Collection - do uzytku na Facebooku i Instagramie, bez atrybucji",
+    "platformy": [
+      "facebook",
+      "instagram"
+    ]
+  },
+  "lektor": "ElevenLabs eleven_v3, głos bloga, teksty z ekranu rolki",
+  "dlugosc_s": 14.87,
+  "format": "1080x1920 H.264 + AAC, faststart",
+  "okladka": "klatka 0",
+  "wygenerowano": "2026-12-06T03:11:02+00:00"
+}

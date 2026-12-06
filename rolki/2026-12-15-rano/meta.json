@@ -1,0 +1,32 @@
+{
+  "data": "2026-12-15",
+  "slot": "rano",
+  "publikacja": "08:00",
+  "scena": "zwykly-osiedle",
+  "typ_okazji": "sezon",
+  "id_pytania": 196,
+  "link": "https://jazda.io/testy/wszystkie-pytania/196",
+  "blog": "https://jazda.io/blog/znak-b-36-zakaz-zatrzymywania-sie-na-minute",
+  "pytanie": "Czy na drodze za tym znakiem wolno Ci zatrzymać pojazd na czas do 1 minuty?",
+  "poprawna_odpowiedz": "Nie",
+  "uzasadnienie": "Znak B-36 oznacza zakaz zatrzymania pojazdu. Zatrzymanie to unieruchomienie pojazdu trwające nie dłużej niż 1 minutę. Dlatego na minutę też nie wolno się tu zatrzymać.",
+  "podstawa": "§ 28 ust. 2 rozporządzenia o znakach, art. 2 pkt 29 PoRD",
+  "numer_katalogu": 1541,
+  "punkty": 3,
+  "utwor": {
+    "plik": "rise-up.mp3",
+    "tytul": "Rise Up",
+    "autor": null,
+    "zrodlo": "Meta Sound Collection",
+    "licencja": "Meta Sound Collection - do uzytku na Facebooku i Instagramie, bez atrybucji",
+    "platformy": [
+      "facebook",
+      "instagram"
+    ]
+  },
+  "lektor": "ElevenLabs eleven_v3, głos bloga, teksty z ekranu rolki",
+  "dlugosc_s": 14.77,
+  "format": "1080x1920 H.264 + AAC, faststart",
+  "okladka": "klatka 0",
+  "wygenerowano": "2026-12-06T03:10:44+00:00"
+}

@@ -1,0 +1,32 @@
+{
+  "data": "2026-12-17",
+  "slot": "rano",
+  "publikacja": "08:00",
+  "scena": "jesien-park",
+  "typ_okazji": "sezon",
+  "id_pytania": 534,
+  "link": "https://jazda.io/testy/wszystkie-pytania/534",
+  "blog": "https://jazda.io/blog/odstep-przy-omijaniu-czy-zawsze-jeden-metr",
+  "pytanie": "Czy masz obowiązek zachować odstęp co najmniej 1 metra od omijanego obiektu?",
+  "poprawna_odpowiedz": "Nie",
+  "uzasadnienie": "Przy omijaniu przepis wymaga bezpiecznego odstępu od omijanego pojazdu, uczestnika ruchu lub przeszkody. W razie potrzeby trzeba też zmniejszyć prędkość.",
+  "podstawa": "art. 23 ust. 1 pkt 2 PoRD, art. 24 ust. 2 PoRD",
+  "numer_katalogu": 3158,
+  "punkty": 2,
+  "utwor": {
+    "plik": "shine-instrumental.mp3",
+    "tytul": "Shine (Instrumental)",
+    "autor": null,
+    "zrodlo": "Meta Sound Collection",
+    "licencja": "Meta Sound Collection - do uzytku na Facebooku i Instagramie, bez atrybucji",
+    "platformy": [
+      "facebook",
+      "instagram"
+    ]
+  },
+  "lektor": "ElevenLabs eleven_v3, głos bloga, teksty z ekranu rolki",
+  "dlugosc_s": 13.85,
+  "format": "1080x1920 H.264 + AAC, faststart",
+  "okladka": "klatka 0",
+  "wygenerowano": "2026-12-06T03:13:34+00:00"
+}

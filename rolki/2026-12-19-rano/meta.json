@@ -1,0 +1,32 @@
+{
+  "data": "2026-12-19",
+  "slot": "rano",
+  "publikacja": "08:00",
+  "scena": "jesien-latarnie",
+  "typ_okazji": "sezon",
+  "id_pytania": 2409,
+  "link": "https://jazda.io/testy/wszystkie-pytania/2409",
+  "blog": "https://jazda.io/blog/przejazd-dla-rowerzystow-przejscie-pieszych",
+  "pytanie": "Czy zbliżasz się do przejazdu dla rowerzystów i przejścia dla pieszych?",
+  "poprawna_odpowiedz": "Tak",
+  "uzasadnienie": "Na zdjęciu stoi znak D-6b z pieszym i rowerzystą, a na jezdni są pasy i czerwony przejazd dla rowerzystów. Znak D-6b oznacza występujące obok siebie przejście dla pieszych i przejazd dla rowerzystów.",
+  "podstawa": "§ 47 ust. 3 rozporządzenia o znakach",
+  "numer_katalogu": 8517,
+  "punkty": 1,
+  "utwor": {
+    "plik": "be-happy-instrumental.mp3",
+    "tytul": "Be Happy (Instrumental)",
+    "autor": null,
+    "zrodlo": "Meta Sound Collection",
+    "licencja": "Meta Sound Collection - do uzytku na Facebooku i Instagramie, bez atrybucji",
+    "platformy": [
+      "facebook",
+      "instagram"
+    ]
+  },
+  "lektor": "ElevenLabs eleven_v3, głos bloga, teksty z ekranu rolki",
+  "dlugosc_s": 13.54,
+  "format": "1080x1920 H.264 + AAC, faststart",
+  "okladka": "klatka 0",
+  "wygenerowano": "2026-12-06T03:11:14+00:00"
+}

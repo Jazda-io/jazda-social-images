@@ -1,0 +1,32 @@
+{
+  "data": "2026-12-17",
+  "slot": "popoludnie",
+  "publikacja": "16:00",
+  "scena": "zwykly-osiedle",
+  "typ_okazji": "sezon",
+  "id_pytania": 440,
+  "link": "https://jazda.io/testy/wszystkie-pytania/440",
+  "blog": "https://jazda.io/blog/znak-d-42-wjazd-na-obszar-zabudowany",
+  "pytanie": "Czy ten znak oznacza wjazd na obszar zabudowany?",
+  "poprawna_odpowiedz": "Tak",
+  "uzasadnienie": "Na zdjęciu stoi znak D-42, biała tablica z czarnymi sylwetkami budynków. Znak D-42 oznacza wjazd na obszar zabudowany.",
+  "podstawa": "§ 58 ust. 3 rozporządzenia o znakach",
+  "numer_katalogu": 2866,
+  "punkty": 1,
+  "utwor": {
+    "plik": "lazy-river.mp3",
+    "tytul": "Lazy River",
+    "autor": null,
+    "zrodlo": "Meta Sound Collection",
+    "licencja": "Meta Sound Collection - do uzytku na Facebooku i Instagramie, bez atrybucji",
+    "platformy": [
+      "facebook",
+      "instagram"
+    ]
+  },
+  "lektor": "ElevenLabs eleven_v3, głos bloga, teksty z ekranu rolki",
+  "dlugosc_s": 13.64,
+  "format": "1080x1920 H.264 + AAC, faststart",
+  "okladka": "klatka 0",
+  "wygenerowano": "2026-12-06T03:13:31+00:00"
+}
