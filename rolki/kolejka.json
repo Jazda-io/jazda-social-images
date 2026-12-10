@@ -283,17 +283,24 @@
       "data": "2026-12-10",
       "slot": "popoludnie",
       "status": "gotowa",
-      "scena": "zima-wies",
-      "id_pytania": 3042,
-      "katalog": "rolki/2026-12-10/"
+      "scena": "zima-parking",
+      "id_pytania": 1049,
+      "katalog": "rolki/2026-12-10/",
+      "zastapiona": {
+        "id_pytania": 3042,
+        "katalog": "rolki/2026-12-10/r0/",
+        "powod": "ODRZUCONE przez Recenzenta 10.12 14:44: kategoria AM, nie B"
+      },
+      "zrodlo": "rolki/2026-12-10-rano/ (zapas poranny, slot rano wycofany od 10.12)"
     },
     {
       "data": "2026-12-10",
       "slot": "rano",
-      "status": "gotowa",
+      "status": "pominieta",
       "scena": "zima-parking",
       "id_pytania": 1049,
-      "katalog": "rolki/2026-12-10-rano/"
+      "katalog": "rolki/2026-12-10-rano/",
+      "uwaga": "uzyta jako popoludniowa 2026-12-10 (rolki/2026-12-10/)"
     },
     {
       "data": "2026-12-11",

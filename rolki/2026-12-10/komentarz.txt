@@ -1,10 +1,10 @@
-Odpowiedź: Tak.
+Odpowiedź: Nie.
 
-To znak A-11a „próg zwalniający”. Ostrzega o wypukłości na jezdni, która ma spowolnić ruch pojazdów.
+Znak A-5 „skrzyżowanie dróg” ostrzega o skrzyżowaniu, na którym pierwszeństwo nie jest określone znakami. Zbliżając się do skrzyżowania, ustępujesz pierwszeństwa pojazdowi nadjeżdżającemu z prawej strony.
 
-Częsty błąd: Wielu myśli, że próg jest zaraz przy znaku. Tabliczka „15 m” mówi, że jest 15 metrów dalej. Zwolnij, zanim do niego dojedziesz.
+Częsty błąd: Wielu myśli, że na osiedlowym skrzyżowaniu pierwszy jedzie ten, kto jedzie szerszą ulicą. Gdy pierwszeństwa nie określają znaki, ustępujesz pojazdowi nadjeżdżającemu z prawej strony.
 
-Podstawa: § 7 ust. 2 i § 3 ust. 4 rozporządzenia o znakach.
+Podstawa: art. 25 ust. 1 PoRD, § 5 ust. 1 rozporządzenia o znakach.
 
-To pytanie z wyjaśnieniem: https://jazda.io/testy/wszystkie-pytania/3042
-Więcej na blogu: https://jazda.io/blog/znak-a-11a-prog-zwalniajacy-na-jezdni-am
+To pytanie z wyjaśnieniem: https://jazda.io/testy/wszystkie-pytania/1049
+Więcej na blogu: https://jazda.io/blog/brak-pierwszenstwa-przed-wszystkimi-na-rownorzednym
