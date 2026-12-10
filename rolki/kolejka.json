@@ -1,9 +1,9 @@
 {
   "publikacja": "rolki",
   "opis": "Kolejka rolek v3. Dwie paczki na dzień: rolki/<data>/ (slot popoludnie, 16:00) i rolki/<data>-rano/ (slot rano, 08:00). Statusy: gotowa, opublikowana, pominieta. Rolki robi rutyna Claude (jazda-excel/social/v3/RUTYNA-CLAUDE.md), publikuje Publisher. Pole publikacja: rolki albo v1 (przełącza właściciel komendą TRYB u Publishera).",
-  "zaktualizowano": "2026-12-09T15:59:39+00:00",
-  "liczone_od": "2026-12-10",
-  "zapas_dni": 12,
+  "zaktualizowano": "2026-12-10T15:48:15+00:00",
+  "liczone_od": "2026-12-11",
+  "zapas_dni": 11,
   "ostatnia_gotowa": "2026-12-21",
   "zapas_rano_dni": 13,
   "ostatnia_gotowa_rano": "2026-12-21",
@@ -282,7 +282,7 @@
     {
       "data": "2026-12-10",
       "slot": "popoludnie",
-      "status": "gotowa",
+      "status": "opublikowana",
       "scena": "zima-parking",
       "id_pytania": 1049,
       "katalog": "rolki/2026-12-10/",
@@ -291,7 +291,11 @@
         "katalog": "rolki/2026-12-10/r0/",
         "powod": "ODRZUCONE przez Recenzenta 10.12 14:44: kategoria AM, nie B"
       },
-      "zrodlo": "rolki/2026-12-10-rano/ (zapas poranny, slot rano wycofany od 10.12)"
+      "zrodlo": "rolki/2026-12-10-rano/ (zapas poranny, slot rano wycofany od 10.12)",
+      "opublikowano": "2026-12-10T15:47:37Z",
+      "instagram": "https://www.instagram.com/reel/DgxgmwqCf8j/",
+      "tiktok": "p_inbox_url~v2.7717696674071611414",
+      "x": "2131053337499840992"
     },
     {
       "data": "2026-12-10",
