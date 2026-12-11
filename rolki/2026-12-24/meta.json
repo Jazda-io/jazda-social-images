@@ -1,0 +1,32 @@
+{
+  "data": "2026-12-24",
+  "slot": "popoludnie",
+  "publikacja": "16:00",
+  "scena": "boze-narodzenie",
+  "typ_okazji": "swieto",
+  "id_pytania": 2288,
+  "link": "https://jazda.io/testy/wszystkie-pytania/2288",
+  "blog": "https://jazda.io/blog/znak-a32-oszronienie-i-gololedz",
+  "pytanie": "Czy w tej sytuacji jesteś ostrzegany o możliwości występowania gołoledzi na jezdni?",
+  "poprawna_odpowiedz": "Tak",
+  "uzasadnienie": "Znak A-32 ostrzega o mogącym występować na drodze oszronieniu jezdni lub gołoledzi. Znaki ostrzegawcze zobowiązują do zachowania szczególnej ostrożności.",
+  "podstawa": "§ 12 ust. 2 i § 3 ust. 1 rozporządzenia o znakach",
+  "numer_katalogu": 8081,
+  "punkty": 2,
+  "utwor": {
+    "plik": "nutcracker-sweet.mp3",
+    "tytul": "Nutcracker Sweet",
+    "autor": null,
+    "zrodlo": "Meta Sound Collection",
+    "licencja": "Meta Sound Collection - do uzytku na Facebooku i Instagramie, bez atrybucji",
+    "platformy": [
+      "facebook",
+      "instagram"
+    ]
+  },
+  "lektor": "ElevenLabs eleven_v3, głos bloga, teksty z ekranu rolki",
+  "dlugosc_s": 14.02,
+  "format": "1080x1920 H.264 + AAC, faststart",
+  "okladka": "klatka 0",
+  "wygenerowano": "2026-12-11T02:56:19+00:00"
+}

@@ -1,0 +1,32 @@
+{
+  "data": "2026-12-25",
+  "slot": "popoludnie",
+  "publikacja": "16:00",
+  "scena": "zima-las",
+  "typ_okazji": "sezon",
+  "id_pytania": 533,
+  "link": "https://jazda.io/testy/wszystkie-pytania/533",
+  "blog": "https://jazda.io/blog/bezpieczny-odstep-od-omijanej-przeszkody",
+  "pytanie": "Czy masz obowiązek zachować bezpieczny odstęp od omijanej przeszkody?",
+  "poprawna_odpowiedz": "Tak",
+  "uzasadnienie": "Przy omijaniu musisz zachować bezpieczny odstęp od omijanego pojazdu, uczestnika ruchu lub przeszkody. W razie potrzeby zmniejszasz też prędkość.",
+  "podstawa": "art. 23 ust. 1 pkt 2 PoRD",
+  "numer_katalogu": 3157,
+  "punkty": 2,
+  "utwor": {
+    "plik": "shine-instrumental.mp3",
+    "tytul": "Shine (Instrumental)",
+    "autor": null,
+    "zrodlo": "Meta Sound Collection",
+    "licencja": "Meta Sound Collection - do uzytku na Facebooku i Instagramie, bez atrybucji",
+    "platformy": [
+      "facebook",
+      "instagram"
+    ]
+  },
+  "lektor": "ElevenLabs eleven_v3, głos bloga, teksty z ekranu rolki",
+  "dlugosc_s": 13.75,
+  "format": "1080x1920 H.264 + AAC, faststart",
+  "okladka": "klatka 0",
+  "wygenerowano": "2026-12-11T02:56:22+00:00"
+}

@@ -1,0 +1,32 @@
+{
+  "data": "2026-12-26",
+  "slot": "popoludnie",
+  "publikacja": "16:00",
+  "scena": "zima-miasto",
+  "typ_okazji": "sezon",
+  "id_pytania": 2284,
+  "link": "https://jazda.io/testy/wszystkie-pytania/2284",
+  "blog": "https://jazda.io/blog/znak-a17-dzieci-nie-przejscie",
+  "pytanie": "Czy w tej sytuacji jesteś ostrzegany, że zbliżasz się do przejścia dla pieszych?",
+  "poprawna_odpowiedz": "Nie",
+  "uzasadnienie": "Na zdjęciu stoi znak A-17 „dzieci”. Ostrzega o miejscu na drodze szczególnie uczęszczanym przez dzieci, a o przejściu dla pieszych ostrzega znak A-16.",
+  "podstawa": "§ 8 ust. 1 i 2 rozporządzenia o znakach",
+  "numer_katalogu": 8073,
+  "punkty": 2,
+  "utwor": {
+    "plik": "ta-na-na.mp3",
+    "tytul": "Ta Na Na",
+    "autor": null,
+    "zrodlo": "Meta Sound Collection",
+    "licencja": "Meta Sound Collection - do uzytku na Facebooku i Instagramie, bez atrybucji",
+    "platformy": [
+      "facebook",
+      "instagram"
+    ]
+  },
+  "lektor": "ElevenLabs eleven_v3, głos bloga, teksty z ekranu rolki",
+  "dlugosc_s": 14.74,
+  "format": "1080x1920 H.264 + AAC, faststart",
+  "okladka": "klatka 0",
+  "wygenerowano": "2026-12-11T03:00:25+00:00"
+}

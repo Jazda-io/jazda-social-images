@@ -1,0 +1,32 @@
+{
+  "data": "2026-12-22",
+  "slot": "popoludnie",
+  "publikacja": "16:00",
+  "scena": "zima-autostrada",
+  "typ_okazji": "sezon",
+  "id_pytania": 1132,
+  "link": "https://jazda.io/testy/wszystkie-pytania/1132",
+  "blog": "https://jazda.io/blog/cofanie-na-autostradzie-zakaz",
+  "pytanie": "Czy masz prawo cofać pojazdem na autostradzie po włączeniu świateł awaryjnych pojazdu?",
+  "poprawna_odpowiedz": "Nie",
+  "uzasadnienie": "Przepisy zabraniają cofania pojazdem na autostradzie. Ten zakaz nie ma wyjątku dla świateł awaryjnych.",
+  "podstawa": "art. 23 ust. 2 PoRD",
+  "numer_katalogu": 6203,
+  "punkty": 2,
+  "utwor": {
+    "plik": "perfect-instrumental.mp3",
+    "tytul": "Perfect (Instrumental)",
+    "autor": null,
+    "zrodlo": "Meta Sound Collection",
+    "licencja": "Meta Sound Collection - do uzytku na Facebooku i Instagramie, bez atrybucji",
+    "platformy": [
+      "facebook",
+      "instagram"
+    ]
+  },
+  "lektor": "ElevenLabs eleven_v3, głos bloga, teksty z ekranu rolki",
+  "dlugosc_s": 13.78,
+  "format": "1080x1920 H.264 + AAC, faststart",
+  "okladka": "klatka 0",
+  "wygenerowano": "2026-12-11T02:56:11+00:00"
+}
