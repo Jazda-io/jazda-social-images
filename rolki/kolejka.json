@@ -1,11 +1,11 @@
 {
   "publikacja": "rolki",
   "opis": "Kolejka rolek v3. Dwie paczki na dzień: rolki/<data>/ (slot popoludnie, 16:00) i rolki/<data>-rano/ (slot rano, 08:00). Statusy: gotowa, opublikowana, pominieta. Rolki robi rutyna Claude (jazda-excel/social/v3/RUTYNA-CLAUDE.md), publikuje Publisher. Pole publikacja: rolki albo v1 (przełącza właściciel komendą TRYB u Publishera).",
-  "zaktualizowano": "2026-12-11T16:39:50+00:00",
+  "zaktualizowano": "2026-12-12T15:00:56+00:00",
   "liczone_od": "2026-12-12",
   "zapas_dni": 15,
   "ostatnia_gotowa": "2026-12-26",
-  "zapas_rano_dni": 11,
+  "zapas_rano_dni": 10,
   "ostatnia_gotowa_rano": "2026-12-21",
   "rolki": [
     {
