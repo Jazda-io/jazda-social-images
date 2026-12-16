@@ -1,0 +1,33 @@
+{
+  "data": "2026-12-27",
+  "slot": "popoludnie",
+  "publikacja": "16:00",
+  "scena": "zima-wies",
+  "typ_okazji": "sezon",
+  "id_pytania": 458,
+  "kategorie": "A, A1, A2, AM, B, B1, C, C1, D, D1, T",
+  "link": "https://jazda.io/testy/wszystkie-pytania/458",
+  "blog": "https://jazda.io/blog/zatrzymanie-na-poboczu-za-linia-przerywana",
+  "pytanie": "Czy w tej sytuacji wolno Ci zatrzymać pojazd na prawym poboczu?",
+  "poprawna_odpowiedz": "Tak",
+  "uzasadnienie": "Na zdjęciu krawędź jezdni wyznacza linia przerywana P-7a. Zakaz wjazdu na pobocze kierującemu pojazdem samochodowym oznacza linia ciągła P-7b.",
+  "podstawa": "§ 86 ust. 8 rozporządzenia o znakach",
+  "numer_katalogu": 2909,
+  "punkty": 1,
+  "utwor": {
+    "plik": "lazy-river.mp3",
+    "tytul": "Lazy River",
+    "autor": null,
+    "zrodlo": "Meta Sound Collection",
+    "licencja": "Meta Sound Collection - do uzytku na Facebooku i Instagramie, bez atrybucji",
+    "platformy": [
+      "facebook",
+      "instagram"
+    ]
+  },
+  "lektor": "ElevenLabs eleven_v3, głos bloga, teksty z ekranu rolki",
+  "dlugosc_s": 14.84,
+  "format": "1080x1920 H.264 + AAC, faststart",
+  "okladka": "klatka 0",
+  "wygenerowano": "2026-12-16T03:06:12+00:00"
+}

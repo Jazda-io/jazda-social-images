@@ -1,0 +1,33 @@
+{
+  "data": "2026-12-28",
+  "slot": "popoludnie",
+  "publikacja": "16:00",
+  "scena": "zima-autostrada",
+  "typ_okazji": "sezon",
+  "id_pytania": 1205,
+  "kategorie": "B, C, C1, D, D1",
+  "link": "https://jazda.io/testy/wszystkie-pytania/1205",
+  "blog": "https://jazda.io/blog/swiatla-awaryjne-na-autostradzie-po-wypadku",
+  "pytanie": "Czy na autostradzie masz obowiązek włączyć światła awaryjne unieruchomionego z powodu wypadku pojazdu, którym kierujesz?",
+  "poprawna_odpowiedz": "Tak",
+  "uzasadnienie": "Postój pojazdu z powodu wypadku na autostradzie sygnalizujesz w każdym przypadku. Włączasz światła awaryjne i stawiasz ostrzegawczy trójkąt odblaskowy 100 m za pojazdem.",
+  "podstawa": "art. 50 ust. 1 pkt 1 i ust. 2 pkt 1 PoRD",
+  "numer_katalogu": 6302,
+  "punkty": 1,
+  "utwor": {
+    "plik": "march-madness.mp3",
+    "tytul": "March Madness",
+    "autor": null,
+    "zrodlo": "Meta Sound Collection",
+    "licencja": "Meta Sound Collection - do uzytku na Facebooku i Instagramie, bez atrybucji",
+    "platformy": [
+      "facebook",
+      "instagram"
+    ]
+  },
+  "lektor": "ElevenLabs eleven_v3, głos bloga, teksty z ekranu rolki",
+  "dlugosc_s": 14.87,
+  "format": "1080x1920 H.264 + AAC, faststart",
+  "okladka": "klatka 0",
+  "wygenerowano": "2026-12-16T03:06:17+00:00"
+}

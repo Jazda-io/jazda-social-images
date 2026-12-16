@@ -1,0 +1,33 @@
+{
+  "data": "2026-12-31",
+  "slot": "popoludnie",
+  "publikacja": "16:00",
+  "scena": "nowy-rok",
+  "typ_okazji": "swieto",
+  "id_pytania": 2385,
+  "kategorie": "B",
+  "link": "https://jazda.io/testy/wszystkie-pytania/2385",
+  "blog": "https://jazda.io/blog/ile-promili-alkoholu-za-kierownica",
+  "pytanie": "Czy masz prawo prowadzić pojazd gdy stężenie alkoholu we krwi w Twoim organizmie przekracza 0,2‰?",
+  "poprawna_odpowiedz": "Nie",
+  "uzasadnienie": "Stężenie alkoholu we krwi od 0,2‰ do 0,5‰ to stan po użyciu alkoholu, a powyżej 0,5‰ to stan nietrzeźwości. W obu stanach kierowanie pojazdem jest zabronione.",
+  "podstawa": "art. 45 ust. 1 pkt 1 PoRD, art. 46 ust. 2 i 3 ustawy o wychowaniu w trzeźwości",
+  "numer_katalogu": 8417,
+  "punkty": 2,
+  "utwor": {
+    "plik": "spring-from-the-four-seasons-by-vivaldi.mp3",
+    "tytul": "Spring (From The Four Seasons By Vivaldi)",
+    "autor": null,
+    "zrodlo": "Meta Sound Collection",
+    "licencja": "Meta Sound Collection - do uzytku na Facebooku i Instagramie, bez atrybucji",
+    "platformy": [
+      "facebook",
+      "instagram"
+    ]
+  },
+  "lektor": "ElevenLabs eleven_v3, głos bloga, teksty z ekranu rolki",
+  "dlugosc_s": 14.77,
+  "format": "1080x1920 H.264 + AAC, faststart",
+  "okladka": "klatka 0",
+  "wygenerowano": "2026-12-16T03:06:33+00:00"
+}

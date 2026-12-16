@@ -1,0 +1,33 @@
+{
+  "data": "2026-12-29",
+  "slot": "popoludnie",
+  "publikacja": "16:00",
+  "scena": "zima-parking",
+  "typ_okazji": "sezon",
+  "id_pytania": 1028,
+  "kategorie": "A, A1, A2, AM, B, B1, C, C1, D, D1, T",
+  "link": "https://jazda.io/testy/wszystkie-pytania/1028",
+  "blog": "https://jazda.io/blog/przerywana-linia-jako-pas-postojowy-oznakowanie",
+  "pytanie": "Czy ten znak poziomy wyznacza pas postojowy?",
+  "poprawna_odpowiedz": "Tak",
+  "uzasadnienie": "Linia przy prawej krawędzi, za którą stoją auta, to znak P-19 „linia wyznaczająca pas postojowy”. Wyznacza pas przeznaczony na postój pojazdów wzdłuż krawędzi jezdni.",
+  "podstawa": "§ 90 ust. 3 rozporządzenia o znakach",
+  "numer_katalogu": 6060,
+  "punkty": 1,
+  "utwor": {
+    "plik": "perfect-instrumental.mp3",
+    "tytul": "Perfect (Instrumental)",
+    "autor": null,
+    "zrodlo": "Meta Sound Collection",
+    "licencja": "Meta Sound Collection - do uzytku na Facebooku i Instagramie, bez atrybucji",
+    "platformy": [
+      "facebook",
+      "instagram"
+    ]
+  },
+  "lektor": "ElevenLabs eleven_v3, głos bloga, teksty z ekranu rolki",
+  "dlugosc_s": 13.64,
+  "format": "1080x1920 H.264 + AAC, faststart",
+  "okladka": "klatka 0",
+  "wygenerowano": "2026-12-16T03:06:22+00:00"
+}
