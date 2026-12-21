@@ -1,0 +1,33 @@
+{
+  "data": "2027-01-04",
+  "slot": "popoludnie",
+  "publikacja": "16:00",
+  "scena": "zima-parking",
+  "typ_okazji": "sezon",
+  "id_pytania": 576,
+  "kategorie": "A, A1, A2, AM, B, B1, C, C1, D, D1, T",
+  "link": "https://jazda.io/testy/wszystkie-pytania/576",
+  "blog": "https://jazda.io/blog/zakaz-zatrzymywania-tabliczka-t24-usuniecie-pojazdu",
+  "pytanie": "Czy pojazd pozostawiony na jezdni za tym znakiem może zostać usunięty na koszt właściciela?",
+  "poprawna_odpowiedz": "Tak",
+  "uzasadnienie": "Znak B-36 oznacza zakaz zatrzymania pojazdu. Tabliczka T-24 pod nim wskazuje, że pojazd pozostawiony w miejscu obowiązywania zakazu zostanie usunięty z drogi na koszt właściciela.",
+  "podstawa": "§ 28 ust. 2 i 5 rozporządzenia o znakach, art. 130a ust. 1 pkt 5 PoRD",
+  "numer_katalogu": 3426,
+  "punkty": 3,
+  "utwor": {
+    "plik": "kiss-of-spring.mp3",
+    "tytul": "Kiss Of Spring",
+    "autor": null,
+    "zrodlo": "Meta Sound Collection",
+    "licencja": "Meta Sound Collection - do uzytku na Facebooku i Instagramie, bez atrybucji",
+    "platformy": [
+      "facebook",
+      "instagram"
+    ]
+  },
+  "lektor": "ElevenLabs eleven_v3, głos bloga, teksty z ekranu rolki",
+  "dlugosc_s": 14.72,
+  "format": "1080x1920 H.264 + AAC, faststart",
+  "okladka": "klatka 0",
+  "wygenerowano": "2026-12-21T02:54:24+00:00"
+}

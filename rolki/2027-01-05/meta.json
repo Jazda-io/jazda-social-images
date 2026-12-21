@@ -1,0 +1,33 @@
+{
+  "data": "2027-01-05",
+  "slot": "popoludnie",
+  "publikacja": "16:00",
+  "scena": "zima-las",
+  "typ_okazji": "sezon",
+  "id_pytania": 46,
+  "kategorie": "A, A1, A2, AM, B, B1, C, C1, D, D1, T",
+  "link": "https://jazda.io/testy/wszystkie-pytania/46",
+  "blog": "https://jazda.io/blog/znak-a2-niebezpieczny-zakret-w-lewo",
+  "pytanie": "Czy w przedstawionej sytuacji jesteś ostrzegany o kilku niebezpiecznych zakrętach w lewo?",
+  "poprawna_odpowiedz": "Nie",
+  "uzasadnienie": "Znak A-2 ostrzega o niebezpiecznym zakręcie w lewo. O kilku zakrętach, z których pierwszy jest w lewo, ostrzega znak A-4.",
+  "podstawa": "§ 4 ust. 1 i 2 rozporządzenia o znakach",
+  "numer_katalogu": 892,
+  "punkty": 2,
+  "utwor": {
+    "plik": "lazy-river.mp3",
+    "tytul": "Lazy River",
+    "autor": null,
+    "zrodlo": "Meta Sound Collection",
+    "licencja": "Meta Sound Collection - do uzytku na Facebooku i Instagramie, bez atrybucji",
+    "platformy": [
+      "facebook",
+      "instagram"
+    ]
+  },
+  "lektor": "ElevenLabs eleven_v3, głos bloga, teksty z ekranu rolki",
+  "dlugosc_s": 14.74,
+  "format": "1080x1920 H.264 + AAC, faststart",
+  "okladka": "klatka 0",
+  "wygenerowano": "2026-12-21T02:54:29+00:00"
+}

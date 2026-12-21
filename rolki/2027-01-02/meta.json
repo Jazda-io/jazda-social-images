@@ -1,0 +1,33 @@
+{
+  "data": "2027-01-02",
+  "slot": "popoludnie",
+  "publikacja": "16:00",
+  "scena": "zima-wies",
+  "typ_okazji": "sezon",
+  "id_pytania": 654,
+  "kategorie": "A, A1, A2, B, B1, C, C1, D, D1, T",
+  "link": "https://jazda.io/testy/wszystkie-pytania/654",
+  "blog": "https://jazda.io/blog/zakaz-wyprzedzania-znak-b25",
+  "pytanie": "Kierujesz pojazdem silnikowym. Czy ten znak zabrania Ci wyprzedzania pojazdów silnikowych wielośladowych?",
+  "poprawna_odpowiedz": "Tak",
+  "uzasadnienie": "Znak B-25 zabrania kierującym pojazdami silnikowymi wyprzedzania pojazdów silnikowych wielośladowych. Kierujesz pojazdem silnikowym, więc ten zakaz Cię obejmuje.",
+  "podstawa": "§ 23 ust. 1 rozporządzenia o znakach",
+  "numer_katalogu": 3642,
+  "punkty": 3,
+  "utwor": {
+    "plik": "be-happy-instrumental.mp3",
+    "tytul": "Be Happy (Instrumental)",
+    "autor": null,
+    "zrodlo": "Meta Sound Collection",
+    "licencja": "Meta Sound Collection - do uzytku na Facebooku i Instagramie, bez atrybucji",
+    "platformy": [
+      "facebook",
+      "instagram"
+    ]
+  },
+  "lektor": "ElevenLabs eleven_v3, głos bloga, teksty z ekranu rolki",
+  "dlugosc_s": 14.85,
+  "format": "1080x1920 H.264 + AAC, faststart",
+  "okladka": "klatka 0",
+  "wygenerowano": "2026-12-21T02:54:14+00:00"
+}

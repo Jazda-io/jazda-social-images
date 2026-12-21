@@ -1,11 +1,11 @@
 {
   "publikacja": "rolki",
   "opis": "Kolejka rolek v3. Dwie paczki na dzień: rolki/<data>/ (slot popoludnie, 16:00) i rolki/<data>-rano/ (slot rano, 08:00). Statusy: gotowa, opublikowana, pominieta. Rolki robi rutyna Claude (jazda-excel/social/v3/RUTYNA-CLAUDE.md), publikuje Publisher. Pole publikacja: rolki albo v1 (przełącza właściciel komendą TRYB u Publishera).",
-  "zaktualizowano": "2026-12-20T15:11:55+00:00",
+  "zaktualizowano": "2026-12-21T02:54:29+00:00",
   "liczone_od": "2026-12-21",
-  "zapas_dni": 11,
-  "ostatnia_gotowa": "2026-12-31",
-  "zapas_rano_dni": 6,
+  "zapas_dni": 16,
+  "ostatnia_gotowa": "2027-01-05",
+  "zapas_rano_dni": 1,
   "ostatnia_gotowa_rano": "2026-12-21",
   "rolki": [
     {
@@ -599,6 +599,46 @@
       "scena": "nowy-rok",
       "id_pytania": 2385,
       "katalog": "rolki/2026-12-31/"
+    },
+    {
+      "data": "2027-01-01",
+      "slot": "popoludnie",
+      "status": "gotowa",
+      "scena": "zima-miasto",
+      "id_pytania": 1108,
+      "katalog": "rolki/2027-01-01/"
+    },
+    {
+      "data": "2027-01-02",
+      "slot": "popoludnie",
+      "status": "gotowa",
+      "scena": "zima-wies",
+      "id_pytania": 654,
+      "katalog": "rolki/2027-01-02/"
+    },
+    {
+      "data": "2027-01-03",
+      "slot": "popoludnie",
+      "status": "gotowa",
+      "scena": "zima-autostrada",
+      "id_pytania": 438,
+      "katalog": "rolki/2027-01-03/"
+    },
+    {
+      "data": "2027-01-04",
+      "slot": "popoludnie",
+      "status": "gotowa",
+      "scena": "zima-parking",
+      "id_pytania": 576,
+      "katalog": "rolki/2027-01-04/"
+    },
+    {
+      "data": "2027-01-05",
+      "slot": "popoludnie",
+      "status": "gotowa",
+      "scena": "zima-las",
+      "id_pytania": 46,
+      "katalog": "rolki/2027-01-05/"
     }
   ],
   "tiktok": "v1 (od 27.11.2026: TikTok dostaje post v1 od Social, IG i FB rolke z kolejki)"

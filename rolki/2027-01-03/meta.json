@@ -1,0 +1,33 @@
+{
+  "data": "2027-01-03",
+  "slot": "popoludnie",
+  "publikacja": "16:00",
+  "scena": "zima-autostrada",
+  "typ_okazji": "sezon",
+  "id_pytania": 438,
+  "kategorie": "A, A1, A2, AM, B, B1, C, C1, D, D1, T",
+  "link": "https://jazda.io/testy/wszystkie-pytania/438",
+  "blog": "https://jazda.io/blog/znak-d-7-droga-ekspresowa-1000-m",
+  "pytanie": "Czy w odległości 1000 metrów od tego znaku rozpocznie się droga ekspresowa?",
+  "poprawna_odpowiedz": "Tak",
+  "uzasadnienie": "Znak D-7 oznacza początek lub kontynuację drogi ekspresowej. Tabliczka pod nim wskazuje odległość do początku drogi, tu 1000 m.",
+  "podstawa": "§ 48 ust. 1 i § 50 rozporządzenia o znakach",
+  "numer_katalogu": 2860,
+  "punkty": 1,
+  "utwor": {
+    "plik": "reflections-instrumental.mp3",
+    "tytul": "Reflections (Instrumental)",
+    "autor": null,
+    "zrodlo": "Meta Sound Collection",
+    "licencja": "Meta Sound Collection - do uzytku na Facebooku i Instagramie, bez atrybucji",
+    "platformy": [
+      "facebook",
+      "instagram"
+    ]
+  },
+  "lektor": "ElevenLabs eleven_v3, głos bloga, teksty z ekranu rolki",
+  "dlugosc_s": 14.77,
+  "format": "1080x1920 H.264 + AAC, faststart",
+  "okladka": "klatka 0",
+  "wygenerowano": "2026-12-21T02:54:19+00:00"
+}
