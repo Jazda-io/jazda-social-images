@@ -507,10 +507,13 @@
     {
       "data": "2026-12-21",
       "slot": "popoludnie",
-      "status": "gotowa",
+      "status": "opublikowana",
       "scena": "zima-wies",
       "id_pytania": 432,
-      "katalog": "rolki/2026-12-21/"
+      "katalog": "rolki/2026-12-21/",
+      "opublikowano": "2026-12-21T15:10:45Z",
+      "instagram": "https://www.instagram.com/reel/DhNxIpSoOuR/",
+      "x": "2135030386442805321"
     },
     {
       "data": "2026-12-21",
