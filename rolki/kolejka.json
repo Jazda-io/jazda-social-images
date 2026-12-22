@@ -1,9 +1,9 @@
 {
   "publikacja": "rolki",
   "opis": "Kolejka rolek v3. Dwie paczki na dzień: rolki/<data>/ (slot popoludnie, 16:00) i rolki/<data>-rano/ (slot rano, 08:00). Statusy: gotowa, opublikowana, pominieta. Rolki robi rutyna Claude (jazda-excel/social/v3/RUTYNA-CLAUDE.md), publikuje Publisher. Pole publikacja: rolki albo v1 (przełącza właściciel komendą TRYB u Publishera).",
-  "zaktualizowano": "2026-12-21T02:54:29+00:00",
-  "liczone_od": "2026-12-21",
-  "zapas_dni": 16,
+  "zaktualizowano": "2026-12-22T15:09:26+00:00",
+  "liczone_od": "2026-12-23",
+  "zapas_dni": 14,
   "ostatnia_gotowa": "2027-01-05",
   "zapas_rano_dni": 1,
   "ostatnia_gotowa_rano": "2026-12-21",
@@ -526,10 +526,14 @@
     {
       "data": "2026-12-22",
       "slot": "popoludnie",
-      "status": "gotowa",
+      "status": "opublikowana",
       "scena": "zima-autostrada",
       "id_pytania": 1132,
-      "katalog": "rolki/2026-12-22/"
+      "katalog": "rolki/2026-12-22/",
+      "opublikowano": "2026-12-22T15:08:39Z",
+      "instagram": "https://www.instagram.com/reel/DhQVrgcsJRx/",
+      "tiktok": "p_inbox_url~v2.7722145603752822806",
+      "x": "2135392170500567268"
     },
     {
       "data": "2026-12-23",
