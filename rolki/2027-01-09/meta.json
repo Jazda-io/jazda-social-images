@@ -1,0 +1,33 @@
+{
+  "data": "2027-01-09",
+  "slot": "popoludnie",
+  "publikacja": "16:00",
+  "scena": "zima-autostrada",
+  "typ_okazji": "sezon",
+  "id_pytania": 172,
+  "kategorie": "A, A1, A2, B, C, C1, D, D1",
+  "link": "https://jazda.io/testy/wszystkie-pytania/172",
+  "blog": "https://jazda.io/blog/zawracanie-na-autostradzie-czy-wolno",
+  "pytanie": "Czy na tak oznakowanej drodze wolno Ci zawrócić?",
+  "poprawna_odpowiedz": "Nie",
+  "uzasadnienie": "Znak D-9 oznacza początek lub kontynuację autostrady. Na autostradzie zawracanie jest zabronione.",
+  "podstawa": "§ 48 ust. 2 rozporządzenia o znakach, art. 22 ust. 6 pkt 2 PoRD",
+  "numer_katalogu": 1490,
+  "punkty": 2,
+  "utwor": {
+    "plik": "be-happy-instrumental.mp3",
+    "tytul": "Be Happy (Instrumental)",
+    "autor": null,
+    "zrodlo": "Meta Sound Collection",
+    "licencja": "Meta Sound Collection - do uzytku na Facebooku i Instagramie, bez atrybucji",
+    "platformy": [
+      "facebook",
+      "instagram"
+    ]
+  },
+  "lektor": "ElevenLabs eleven_v3, głos bloga, teksty z ekranu rolki",
+  "dlugosc_s": 12.36,
+  "format": "1080x1920 H.264 + AAC, faststart",
+  "okladka": "klatka 0",
+  "wygenerowano": "2026-12-26T02:41:49+00:00"
+}

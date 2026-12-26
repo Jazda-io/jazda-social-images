@@ -1,0 +1,33 @@
+{
+  "data": "2027-01-10",
+  "slot": "popoludnie",
+  "publikacja": "16:00",
+  "scena": "zima-parking",
+  "typ_okazji": "sezon",
+  "id_pytania": 571,
+  "kategorie": "A, A1, A2, AM, B, B1, C, C1, D, D1, T",
+  "link": "https://jazda.io/testy/wszystkie-pytania/571",
+  "blog": "https://jazda.io/blog/zatrzymanie-bezposrednio-za-skrzyzowaniem",
+  "pytanie": "Czy wolno Ci zatrzymać pojazd na jezdni bezpośrednio za widocznym skrzyżowaniem?",
+  "poprawna_odpowiedz": "Nie",
+  "uzasadnienie": "Nie wolno zatrzymać pojazdu na skrzyżowaniu ani bliżej niż 10 m od niego. Miejsce bezpośrednio za skrzyżowaniem też jest objęte tym zakazem.",
+  "podstawa": "art. 49 ust. 1 pkt 1 PoRD",
+  "numer_katalogu": 3417,
+  "punkty": 2,
+  "utwor": {
+    "plik": "reflections-instrumental.mp3",
+    "tytul": "Reflections (Instrumental)",
+    "autor": null,
+    "zrodlo": "Meta Sound Collection",
+    "licencja": "Meta Sound Collection - do uzytku na Facebooku i Instagramie, bez atrybucji",
+    "platformy": [
+      "facebook",
+      "instagram"
+    ]
+  },
+  "lektor": "ElevenLabs eleven_v3, głos bloga, teksty z ekranu rolki",
+  "dlugosc_s": 14.74,
+  "format": "1080x1920 H.264 + AAC, faststart",
+  "okladka": "klatka 0",
+  "wygenerowano": "2026-12-26T02:38:49+00:00"
+}

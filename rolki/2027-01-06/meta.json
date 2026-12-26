@@ -1,0 +1,33 @@
+{
+  "data": "2027-01-06",
+  "slot": "popoludnie",
+  "publikacja": "16:00",
+  "scena": "trzech-kroli",
+  "typ_okazji": "swieto",
+  "id_pytania": 3194,
+  "kategorie": "B, B1, C, C1, D, D1",
+  "link": "https://jazda.io/testy/wszystkie-pytania/3194",
+  "blog": "https://jazda.io/blog/ozdoby-w-samochodzie-ograniczajace-widocznosc-drogi",
+  "pytanie": "Czy rozmieszczone w taki sposób ozdoby, ograniczają widoczność drogi i rozpraszają uwagę kierującego?",
+  "poprawna_odpowiedz": "Tak",
+  "uzasadnienie": "Szalik i zawieszki przy lusterku zasłaniają część widoku przez przednią szybę. Samochód, którym jedziesz, ma Ci zapewniać dostateczne pole widzenia.",
+  "podstawa": "art. 66 ust. 1 pkt 5 PoRD",
+  "numer_katalogu": 11508,
+  "punkty": 2,
+  "utwor": {
+    "plik": "spring-from-the-four-seasons-by-vivaldi.mp3",
+    "tytul": "Spring (From The Four Seasons By Vivaldi)",
+    "autor": null,
+    "zrodlo": "Meta Sound Collection",
+    "licencja": "Meta Sound Collection - do uzytku na Facebooku i Instagramie, bez atrybucji",
+    "platformy": [
+      "facebook",
+      "instagram"
+    ]
+  },
+  "lektor": "ElevenLabs eleven_v3, głos bloga, teksty z ekranu rolki",
+  "dlugosc_s": 14.59,
+  "format": "1080x1920 H.264 + AAC, faststart",
+  "okladka": "klatka 0",
+  "wygenerowano": "2026-12-26T02:38:29+00:00"
+}
